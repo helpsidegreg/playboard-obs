@@ -17,6 +17,7 @@
 @font-face { font-family: "IBM Plex Sans"; font-weight: 400; font-display: swap; src: url("fonts/IBMPlexSans-Regular.woff2") format("woff2"); }
 @font-face { font-family: "IBM Plex Sans"; font-weight: 500; font-display: swap; src: url("fonts/IBMPlexSans-Medium.woff2") format("woff2"); }
 @font-face { font-family: "IBM Plex Sans"; font-weight: 600; font-display: swap; src: url("fonts/IBMPlexSans-SemiBold.woff2") format("woff2"); }
+@font-face { font-family: "Instrument Serif"; font-weight: 400; font-display: swap; src: url("fonts/InstrumentSerif-Regular.woff2") format("woff2"); }
 @font-face { font-family: "JetBrains Mono"; font-weight: 400; font-display: swap; src: url("fonts/JetBrainsMono-Regular.woff2") format("woff2"); }
 
 :root {
@@ -31,6 +32,7 @@
   --display: "Tasa Orbiter", system-ui, sans-serif;
   --body: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
   --mono: "JetBrains Mono", ui-monospace, monospace;
+  --serif: "Instrument Serif", Georgia, serif;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
@@ -65,9 +67,18 @@ img { display: block; max-width: 100%; height: auto; }
   text-transform: uppercase;
   color: var(--text);
 }
-.eyebrow {
-  margin: 0.9rem 0 2.6rem;
-  font: 400 0.78rem/1 var(--mono);
+.subtitle {
+  margin: 1.1rem 0 0;
+  font: 400 1.85rem/1.1 var(--serif);
+  font-size: clamp(1.35rem, 9cqi, 2.1rem);
+  letter-spacing: -0.005em;
+  text-wrap: balance;
+  color: var(--text);
+}
+.sports {
+  margin: 1rem 0 2.6rem;
+  font: 400 0.72rem/1.7 var(--mono);
+  text-wrap: balance;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--faint);

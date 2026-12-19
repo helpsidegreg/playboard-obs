@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PlayBoard for OBS Studio</title>
+<meta name="description" content="Draw plays over your stream: a free OBS Studio plugin for basketball, hockey, soccer, American football, baseball and handball.">
+<meta property="og:title" content="PlayBoard for OBS Studio">
+<meta property="og:description" content="Draw plays over your stream, live, in any sport.">
+<meta property="og:image" content="images/obs.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="brand">PlayBoard</p>
+    <h1>Draw plays over your stream.</h1>
+    <p class="lead">A free plugin for OBS Studio: runs, passes, screens, zones, players and text, drawn live over the video or on a blank field. Basketball, ice hockey, soccer, American football, baseball and handball.</p>
+    <p class="actions">
+      <a class="button primary" href="#download">Download</a>
+      <span class="version" id="version">Windows · macOS · Linux</span>
+    </p>
+  </div>
+  <figure class="hero wrap">
+    <img src="images/obs.png" width="1600" height="1158" alt="OBS Studio with the PlayBoard dock on the right, drawing a pass, a run and a screen over a basketball game">
+  </figure>
+</header>
+
+<main>
+  <section class="wrap features">
+    <article>
+      <img src="images/dock.png" width="425" height="660" alt="The PlayBoard dock: the program's picture with the marks, the tools, colors and widths" loading="lazy">
+      <div>
+        <h2>Draw on the program, live</h2>
+        <p>The PlayBoard dock shows what your stream shows. Draw on it with the mouse or a pen: the line appears on the stream while your hand moves.</p>
+        <p>Freeze the picture on one instant, hide the board while you prepare the next play, and bring it back: the marks draw themselves again, one after another.</p>
+      </div>
+    </article>
+    <article>
+      <img src="images/tools.png" width="1280" height="720" alt="Every tool: run, pass, carry, block, pen, circle, spotlight, zone, attacker, defender and text" loading="lazy">
+      <div>
+        <h2>The tools of a breakdown</h2>
+        <p>Run, pass, carry, block, pen, circle, spotlight and zone, six colors, three widths. Attackers and defenders are numbered up to the number of players of the sport.</p>
+        <p>Select a mark to move it, recolor it, rename it or delete it. Undo, redo, and a key for every tool.</p>
+      </div>
+    </article>
+    <article>
+      <img src="images/play-half-court.png" width="1280" height="720" alt="A play drawn on a blank FIBA half court" loading="lazy">
+      <div>
+        <h2>A blank field, from the rulebook</h2>
+        <p>Swap the video for a blank field, whole or half, drawn from each sport's own rules: FIBA, NHL, IFAB, NFL, MLB and IHF.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="wrap fields" aria-label="The six fields">
+    <figure><img src="images/field-basketball.png" width="640" height="360" alt="Basketball court" loading="lazy"><figcaption>Basketball · FIBA</figcaption></figure>
+    <figure><img src="images/field-hockey.png" width="640" height="360" alt="Ice hockey rink" loading="lazy"><figcaption>Ice hockey · NHL</figcaption></figure>
+    <figure><img src="images/field-soccer.png" width="640" height="360" alt="Soccer field" loading="lazy"><figcaption>Soccer · IFAB</figcaption></figure>
+    <figure><img src="images/field-football.png" width="640" height="360" alt="American football field" loading="lazy"><figcaption>American football · NFL</figcaption></figure>
+    <figure><img src="images/field-baseball.png" width="640" height="360" alt="Baseball field" loading="lazy"><figcaption>Baseball · MLB</figcaption></figure>
+    <figure><img src="images/field-handball.png" width="640" height="360" alt="Handball court" loading="lazy"><figcaption>Handball · IHF</figcaption></figure>
+  </section>
+
+  <section class="wrap" id="download">
+    <h2>Download</h2>
+    <p class="note" id="release-note">Tested with OBS Studio 32 and 33.</p>
+    <div class="downloads">
+      <article class="os">
+        <h3>Windows</h3>
+        <a class="button primary" data-asset="windows" href="#">Coming soon</a>
+        <ol>
+          <li>Close OBS Studio.</li>
+          <li>Unzip the file into <code>C:\ProgramData\obs-studio\plugins</code>, so that you get <code>plugins\playboard\playboard.dll</code>.</li>
+          <li>Start OBS Studio: the PlayBoard dock opens.</li>
+        </ol>
+      </article>
+      <article class="os">
+        <h3>macOS</h3>
+        <a class="button primary" data-asset="macos" href="#">Coming soon</a>
+        <ol>
+          <li>Close OBS Studio.</li>
+          <li>Open the <code>.pkg</code>. If macOS stops it, open System Settings › Privacy &amp; Security and choose Open Anyway.</li>
+          <li>Start OBS Studio: the PlayBoard dock opens.</li>
+        </ol>
+      </article>
+      <article class="os">
+        <h3>Linux · Flatpak</h3>
+        <a class="button primary" data-asset="flatpak" href="#">Coming soon</a>
+        <ol>
+          <li>For the OBS Studio Flatpak.</li>
+          <li><code>flatpak install --user playboard.flatpak</code></li>
+          <li>Start OBS Studio: the PlayBoard dock opens.</li>
+        </ol>
+      </article>
+      <article class="os">
+        <h3>Linux · Ubuntu</h3>
+        <a class="button primary" data-asset="deb" href="#">Coming soon</a>
+        <ol>
+          <li>For OBS Studio from the official PPA, on Ubuntu 24.04.</li>
+          <li><code>sudo apt install ./playboard.deb</code></li>
+          <li>Start OBS Studio: the PlayBoard dock opens.</li>
+        </ol>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>Start drawing</h2>
+    <ol class="steps">
+      <li>In the PlayBoard dock, click <strong>Add to scene</strong>: the PlayBoard source goes on top of your scene, the size of the canvas.</li>
+      <li>Pick a tool and draw on the picture in the dock.</li>
+      <li>Press <kbd>H</kbd> to hide or show the board, <kbd>Space</kbd> to freeze the picture. More hotkeys are in OBS's Settings › Hotkeys.</li>
+    </ol>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>By Grégoire Marty and <a href="https://hey-metrics.com">hey-metrics.com</a>.</p>
+  <p>Free software under the GNU General Public License, version 2 or later. <span id="source-link"></span></p>
+</footer>
+<script src="site.js" defer></script>
+</body>
+</html>

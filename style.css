@@ -55,19 +55,26 @@ img { display: block; max-width: 100%; height: auto; }
 }
 .col-hero { position: sticky; top: 1rem; min-width: 0; }
 .col-main { min-width: 0; padding-bottom: 4rem; }
-.hero { max-width: 25rem; margin-left: 0.5rem; padding: 4rem 0 2rem; }
+.hero { max-width: 25rem; margin-left: 0.5rem; padding: 4rem 0 2rem; container-type: inline-size; }
 
-.eyebrow {
-  margin: 0 0 1.6rem;
-  font: 400 0.78rem/1 var(--mono);
-  letter-spacing: 0.08em;
+.wordmark {
+  margin: 0;
+  font: 800 2.9rem/0.9 var(--display);
+  font-size: 17.4cqi;
+  letter-spacing: -0.035em;
   text-transform: uppercase;
   color: var(--text);
 }
-.eyebrow span { color: var(--faint); margin-left: 0.4rem; }
-h1 {
+.eyebrow {
+  margin: 0.9rem 0 2.6rem;
+  font: 400 0.78rem/1 var(--mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+.tagline {
   margin: 0 0 1.5rem;
-  font: 700 clamp(1.6rem, 2.6vw, 2.1rem)/1.1 var(--display);
+  font: 700 clamp(1.5rem, 2.2vw, 1.85rem)/1.12 var(--display);
   letter-spacing: -0.02em;
 }
 .accent { color: var(--brand); }

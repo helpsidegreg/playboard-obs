@@ -22,8 +22,8 @@
 :root {
   --bg: #131212;
   --text: #fbfbfb;
-  --soft: #aaaaaa;
-  --faint: #8e8c8a;
+  --soft: #c6c6c6;
+  --faint: #a6a4a1;
   --brand: #fa4616;
   --rule: rgba(255, 255, 255, 0.07);
   --edge: rgba(255, 255, 255, 0.18);

@@ -3,7 +3,7 @@ const patterns = {
   windows: /windows-x64\.zip$/,
   macos: /macos-universal\.pkg$/,
   flatpak: /\.flatpak$/,
-  deb: /x86_64\.deb$/,
+  deb: /\.deb$/,
   source: /source\.tar\.(gz|xz)$/,
 };
 const megabytes = (bytes) => `${(bytes / 1048576).toFixed(1)} MB`;

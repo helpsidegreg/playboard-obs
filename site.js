@@ -1,4 +1,4 @@
-const repo = "gregoirembv/playboard-obs";
+const repo = "helpsidegreg/playboard-obs";
 const patterns = {
   windows: /windows-x64\.zip$/,
   macos: /macos-universal\.pkg$/,

@@ -19,7 +19,7 @@
       <p class="subtitle">An OBS plugin for sports content creators.</p>
       <p class="sports">Basketball&nbsp;· Ice&nbsp;hockey&nbsp;· Soccer&nbsp;· American&nbsp;football&nbsp;· Baseball&nbsp;· Handball</p>
       <p class="tagline">Draw plays <span class="accent">over your stream.</span></p>
-      <p class="sub">A free OBS Studio plugin. Runs, passes, screens, zones, players and text, drawn live over the video or on a blank field from the rulebook.</p>
+      <p class="sub">A free OBS Studio plugin. Runs, passes, screens, zones, players and text, drawn live over the video, with or without a field from the rulebook.</p>
       <div class="ctas">
         <a class="btn btn-primary" href="#download">Download</a>
         <a class="btn btn-ghost" href="#how">How it works</a>
@@ -39,16 +39,16 @@
       <h2 class="section-title" id="what">What it does</h2>
       <ul class="list">
         <li>A PlayBoard source goes on top of your video: the board, the size of the canvas, transparent where nothing is drawn.</li>
-        <li>A PlayBoard dock shows the program's picture. Draw on it, and the stream shows the line as you draw it.</li>
+        <li>PlayBoard shows the program's picture, in a large window of its own or in an OBS dock. Draw on it, and the stream shows the line as you draw it.</li>
         <li>Hide the board while you prepare the next play. Show it again, and the marks draw themselves in, one after the other.</li>
         <li>Freeze the picture on one instant. Undo, redo, and OBS hotkeys for all of it.</li>
-        <li>Swap the video for a blank field in six sports. The board is kept between sessions.</li>
+        <li>Lay a field over the video in six sports: lines only, in white, grey or black. The board is kept between sessions.</li>
       </ul>
     </section>
 
     <section class="section" aria-labelledby="tools">
       <h2 class="section-title" id="tools">The tools</h2>
-      <p>Eleven tools, six colors, three widths. Every tool has its key.</p>
+      <p>Eleven tools, any color, three widths. Every tool has its key.</p>
       <ul class="tools">
         <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 16C6 8 10 6 16 5M11.5 3.5 16.5 5l-3 4"/></svg><span>Run</span><kbd>R</kbd></li>
         <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 16l2-1.8M8 11.7l2-1.8M16.5 4 12 5M16.5 4l-1.2 4.4M16 4.4l-3.2 2.9"/></svg><span>Pass</span><kbd>P</kbd></li>
@@ -67,7 +67,7 @@
 
     <section class="section" aria-labelledby="fields">
       <h2 class="section-title" id="fields">Fields from the rulebook</h2>
-      <p>Each blank field is drawn from its sport's own rules. A line the rules don't measure isn't drawn.</p>
+      <p>Each field is drawn from its sport's own rules, lines only, on a transparent background: put any color or picture under it. A line the rules don't measure isn't drawn.</p>
       <div class="fields">
         <figure><img src="art/field-basketball.svg" alt="Basketball court" loading="lazy"><figcaption>Basketball · FIBA</figcaption></figure>
         <figure><img src="art/field-hockey.svg" alt="Ice hockey rink" loading="lazy"><figcaption>Ice hockey · NHL</figcaption></figure>
@@ -88,7 +88,7 @@
           <ol>
             <li>Close OBS Studio.</li>
             <li>Unzip into <code>C:\ProgramData\obs-studio\plugins</code>, to get <code>plugins\playboard\playboard.dll</code>.</li>
-            <li>Start OBS Studio: the PlayBoard dock opens.</li>
+            <li>Start OBS Studio: PlayBoard opens in a large window.</li>
           </ol>
         </article>
         <article class="os">
@@ -97,7 +97,7 @@
           <ol>
             <li>Close OBS Studio.</li>
             <li>Open the <code>.pkg</code>. If macOS stops it: System Settings › Privacy &amp; Security › Open Anyway.</li>
-            <li>Start OBS Studio: the PlayBoard dock opens.</li>
+            <li>Start OBS Studio: PlayBoard opens in a large window.</li>
           </ol>
         </article>
         <article class="os">
@@ -106,7 +106,7 @@
           <ol>
             <li>For the OBS Studio Flatpak.</li>
             <li><code>flatpak install --user playboard.flatpak</code></li>
-            <li>Start OBS Studio: the PlayBoard dock opens.</li>
+            <li>Start OBS Studio: PlayBoard opens in a large window.</li>
           </ol>
         </article>
         <article class="os">
@@ -115,7 +115,7 @@
           <ol>
             <li>For OBS Studio from the official PPA, on Ubuntu 24.04.</li>
             <li><code>sudo apt install ./playboard.deb</code></li>
-            <li>Start OBS Studio: the PlayBoard dock opens.</li>
+            <li>Start OBS Studio: PlayBoard opens in a large window.</li>
           </ol>
         </article>
       </div>
@@ -125,8 +125,8 @@
       <h2 class="section-title" id="how-title">Start drawing</h2>
       <ol class="steps">
         <li><span>01</span><p>In the PlayBoard dock, click <strong>Add to scene</strong>. The PlayBoard source goes on top of your scene, the size of the canvas.</p></li>
-        <li><span>02</span><p>Pick a tool and draw on the picture in the dock.</p></li>
-        <li><span>03</span><p>Press <kbd>H</kbd> to hide or show the board, <kbd>Space</kbd> to freeze the picture, <kbd>F</kbd> for the blank field. More hotkeys are in OBS's Settings › Hotkeys.</p></li>
+        <li><span>02</span><p>Pick a tool and draw on the picture. <strong>Big board</strong> opens it in a large window, and its cross puts it back in OBS.</p></li>
+        <li><span>03</span><p>Press <kbd>H</kbd> to hide or show the board, <kbd>Space</kbd> to freeze the picture, <kbd>F</kbd> for the field. More hotkeys are in OBS's Settings › Hotkeys.</p></li>
       </ol>
     </section>
 
